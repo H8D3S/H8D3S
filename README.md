@@ -91,21 +91,15 @@ Everything in the security realm! Currently focusing on:
 
 ---
 
-## 📫 Let's Connect
-
-I'd love to hear from you! Feel free to reach out:
-
 - **Email:** weaponshot@proton.me
-- **Twitter:** [@H8D3S](https://twitter.com/h8d3s)
 - **Website:** [H8D3S.github.io](https://H8D3S.github.io)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Profile
 
-[![H8D3S's GitHub stats](https://github-readme-stats.vercel.app/api?username=H8D3S&show_icons=true&theme=dark)](https://github.com/H8D3S)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=H8D3S&layout=compact&theme=dark)](https://github.com/H8D3S)
+[![GitHub followers](https://img.shields.io/github/followers/H8D3S?style=social)](https://github.com/H8D3S)
+[![GitHub User's stars](https://img.shields.io/github/stars/H8D3S?style=social)](https://github.com/H8D3S)
 
 ---
 
