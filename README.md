@@ -5,7 +5,6 @@
 
 <!-- ANIMATED BANNER WITH GRADIENT -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/1?v=4" height="0" width="0" alt=""/>
   
   [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
   ![Profile Views](https://komarev.com/ghpvc/?username=H8D3S&color=00FF41&style=flat-square&label=Profile+Views)
@@ -17,9 +16,13 @@
   
   ➤ **Live Status**: 🟢 ONLINE & ACTIVELY HUNTING VULNERABILITIES
   
- ║ CYBERSECURITY RESEARCH TERMINAL v2.1 ║ ║ Status: OPERATIONAL ⚡ ║ ║ Threat Level: EXPERT 🔴 ║ ║ Mission: SAVING THE INTERNET 🌐 ║ 
+```
+CYBERSECURITY RESEARCH TERMINAL v2.1
+Status: OPERATIONAL ⚡
+Threat Level: EXPERT 🔴
+Mission: SAVING THE INTERNET 🌐
+```
 
-Code
 
 </div>
 
@@ -27,7 +30,7 @@ Code
 
 <!-- TROPHY SHOWCASE -->
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=H8D3S&theme=darkhub&column=7&margin-w=15&margin-h=15&no-bg=true" alt="Trophy"/>
+<img src="https://github-trophies.vercel.app/?username=H8D3S&theme=darkhub&column=7&margin-w=15&margin-h=15&no-bg=true" alt="Trophy"/>
 </div>
 
 ---
@@ -37,7 +40,11 @@ Code
 
 ## 🐍 Contribution Snake Animation
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=H8D3S&bg_color=0d1117&color=00FF41&line=FF006E&point=00FF41&area=true&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/H8D3S/H8D3S/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/H8D3S/H8D3S/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/H8D3S/H8D3S/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -48,9 +55,16 @@ Code
 
 ### 🛡️ CYBERSECURITY THREAT INTELLIGENCE PROFILE
 
- ┃ 🎯 SPECIALIZATIONS ┃ ☑️ Bug Bounty Hunting (Expert) ┃ ☑️ Reverse Engineering (Advanced) ┃ ☑️ Malware Analysis (Professional) ┃ ☑️ Web           ┃ Application Penetration ┃ ☑️ Forensics & Incident Response ┃ ☑️ Zero-Day Research (Cutting Edge) ┃
+```
+🎯 SPECIALIZATIONS
+☑️ Bug Bounty Hunting (Expert)
+☑️ Reverse Engineering (Advanced)
+☑️ Malware Analysis (Professional)
+☑️ Web Application Penetration
+☑️ Forensics & Incident Response
+☑️ Zero-Day Research (Cutting Edge)
+```
 
-Code
 
 </div>
 
@@ -112,7 +126,6 @@ Code
 ⚡ SQLi Detection ⚡ XSS Hunting
 ⚡ LFi Scanning ⚡ CRLF Bypass
 
-Code
 
 [🔗 EXPLOIT](https://github.com/H8D3S/loxs)
 
@@ -127,7 +140,6 @@ Code
 
 🤖 LLM Integration 🔍 Intelligent Fuzzing 📊 Pattern Recognition ⚙️ ffuf Automation
 
-Code
 
 [🔗 EXPLOIT](https://github.com/H8D3S/brainstorm)
 
@@ -142,7 +154,6 @@ Code
 
 ⚡ Concurrent Scanning 🎯 Multi-threading 📍 Network Mapping 🔍 Service Detection
 
-Code
 
 [🔗 EXPLOIT](https://github.com/H8D3S/Simple-port-scanner)
 
@@ -196,7 +207,6 @@ Code
 
 🥇 Bug Bounty Hunter Tier 1 🏅 Security Researcher (Certified) ⭐ GitHub Star Collector 🎯 Vulnerability Discoverer 🔐 Security Advocate 👨‍💻 Code Warrior
 
-Code
 
 </div>
 
@@ -225,9 +235,13 @@ Code
 
 ## 🎯 COLLABORATION OPPORTUNITIES
 
-║ 🐛 ACTIVELY HUNTING BUGS & VULNERABILITIES║ ║ 🔐 OPEN TO SECURITY RESEARCH PROJECTS ║ 📖 MENTORING ASPIRING SECURITY ENGINEERS ║ 🌍 BUILDING     ┃ SAFER INTERNET ║
+```
+🐛 ACTIVELY HUNTING BUGS & VULNERABILITIES
+🔐 OPEN TO SECURITY RESEARCH PROJECTS
+📖 MENTORING ASPIRING SECURITY ENGINEERS
+🌍 BUILDING A SAFER INTERNET
+```
 
-Code
 
 </div>
 
@@ -258,11 +272,14 @@ Code
 
 ---
 
-║ 🛡️ ETHICAL HACKER | SECURITY RESEARCHER ║ Made with ❤️ by H8D3S - 2024/2025 ║Last Updated: 2026-04-11 ║ "Securing tomorrow, one vulnerability at a time" ║
+```
+🛡️ ETHICAL HACKER | SECURITY RESEARCHER
+Made with ❤️ by H8D3S - 2024/2025
+Last Updated: 2026-04-11
+"Securing tomorrow, one vulnerability at a time"
+```
 
-Code
 
 ---
-<img src="https://user-images.githubusercontent.com/1?v=4" height="50" width="50" alt="GitHub Contribution Graph"/>
 
 </div>
